@@ -1,0 +1,6 @@
+@ITCMSS_HostAddress = http://localhost:5207
+
+GET {{ITCMSS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

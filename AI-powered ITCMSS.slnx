@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ITCMSS.Application/ITCMSS.Application.csproj" Id="d1299a89-b56f-4614-976d-76868f860001" />
+  <Project Path="ITCMSS.Domain/ITCMSS.Domain.csproj" Id="e2bd9d7a-e57d-46a4-8f77-7373e489affe" />
+  <Project Path="ITCMSS.Infrastructure/ITCMSS.Infrastructure.csproj" Id="66ca73e3-add1-46a1-8d58-20f7b65e1a48" />
+  <Project Path="ITCMSS.Shared/ITCMSS.Shared.csproj" Id="e165aa0d-8a85-4440-9db4-e3b1318ba0ad" />
+  <Project Path="ITCMSS/ITCMSS.Api.csproj" />
+</Solution>
